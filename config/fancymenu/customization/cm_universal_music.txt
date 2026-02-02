@@ -1,0 +1,80 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = %fancymenu:universal_layout%
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1712562764250
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:fddb5581-07bc-4f4d-a54e-8db5c0087b45-1712562742045] = [groups:][instances:]
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = true
+  render_scroll_list_header_shadow = true
+  render_scroll_list_footer_shadow = true
+  show_scroll_list_header_footer_preview_in_editor = false
+  repeat_scroll_list_header_texture = false
+  repeat_scroll_list_footer_texture = false
+}
+
+element {
+  audio_instance_0 = [source:local]/config/fancymenu/assets/cm_audio/NorthProvince.ogg
+  play_mode = shuffle
+  looping = true
+  volume = 0.9
+  sound_source = music
+  element_type = audio_v2
+  instance_identifier = 05fe16ae-d9e3-4aba-8be2-5d97de0d4de6-1706836045026
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = -158
+  y = -47
+  width = 100
+  height = 100
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = b243afa7-a61b-420b-8312-fc0a5f3002a8-1706836045026
+  [loading_requirement_container_meta:b243afa7-a61b-420b-8312-fc0a5f3002a8-1706836045026] = [groups:][instances:fd5577a9-1490-4b96-b591-b35cbba32057-1706848891155;08c4cf13-c267-4a56-be98-cef6bb07d34d-1706879486392;]
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:fd5577a9-1490-4b96-b591-b35cbba32057-1706848891155] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:08c4cf13-c267-4a56-be98-cef6bb07d34d-1706879486392] = is_daytime:0
+}
+
+element {
+  audio_instance_0 = [source:local]/config/fancymenu/assets/cm_audio/SouthProvince.ogg
+  play_mode = shuffle
+  looping = true
+  volume = 0.9
+  sound_source = music
+  element_type = audio_v2
+  instance_identifier = 4412ec8c-89a8-4eb8-a53f-5ce41c52ebac-1706869271205
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 47
+  y = -47
+  width = 100
+  height = 100
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = b243afa7-a61b-420b-8312-fc0a5f3002a8-1706836045026
+  [loading_requirement_container_meta:b243afa7-a61b-420b-8312-fc0a5f3002a8-1706836045026] = [groups:][instances:fd5577a9-1490-4b96-b591-b35cbba32057-1706848891155;582645dc-fb28-4a44-b7a7-e0f96385e6b6-1706879502156;]
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:fd5577a9-1490-4b96-b591-b35cbba32057-1706848891155] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:582645dc-fb28-4a44-b7a7-e0f96385e6b6-1706879502156] = is_daytime:1
+}
+
